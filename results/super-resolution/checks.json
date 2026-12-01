@@ -1,0 +1,23 @@
+{
+  "zero_matches_bicubic": true,
+  "one_matches_diffusers_pixel_for_pixel": true,
+  "full_mask_steps": 3,
+  "verified_mixed_timesteps": [
+    667,
+    334,
+    1
+  ],
+  "unaligned_input": [
+    31,
+    29
+  ],
+  "unaligned_output": [
+    124,
+    116
+  ],
+  "unaligned_protected_pixels_match": true,
+  "invalid_masks_rejected": [
+    "shape",
+    "nonbinary values"
+  ]
+}
